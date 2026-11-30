@@ -8,8 +8,8 @@
 
 export const DEFAULT_PRICES = {
   city: 'Ernakulam',
-  date: '2026-11-23',
-  dateLabel: '23 Nov 2026',
+  date: '2026-11-30',
+  dateLabel: '30 Nov 2026',
   petrol: 113.53,
   diesel: 102.45,
 }
